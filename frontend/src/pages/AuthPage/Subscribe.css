@@ -1,0 +1,184 @@
+.subscription-page-container {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 1rem;
+    min-height: 60vh;
+}
+
+.subscription-plans-grid {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.aseema-pricing-card {
+    background-color: #f4f6f8;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 3rem 2rem;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.aseema-pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.aseema-pricing-card h3 {
+    font-size: 1.6rem;
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+.sub-type {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+    height: 40px;
+    /* aligning texts that differ in length */
+}
+
+.sub-price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--text-primary);
+    margin-bottom: 2.5rem;
+}
+
+.sub-price .old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 1.1rem;
+    margin-right: 0.5rem;
+    font-weight: normal;
+}
+
+.sub-btn {
+    background-color: #555;
+    color: white;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.sub-btn:hover {
+    background-color: var(--aseema-blue);
+    color: white;
+}
+
+/* Checkout Form styling */
+.checkout-form-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.back-btn {
+    background: transparent;
+    color: var(--aseema-blue);
+    font-weight: bold;
+    padding: 0;
+    margin-bottom: 2rem;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+.subscribe-checkout-box {
+    background: white;
+    padding: 3rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-top: 4px solid var(--aseema-blue);
+}
+
+.subscribe-checkout-box h2 {
+    margin-top: 0;
+    color: var(--aseema-blue);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.subscribe-subtitle {
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.form-group input[type="email"] {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1rem;
+    background-color: #f9f9f9;
+}
+
+.form-group input[type="email"]:focus {
+    outline: none;
+    border-color: var(--aseema-blue);
+    background-color: white;
+}
+
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.topic-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.checkout-submit-btn {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--aseema-red);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    margin-top: 1rem;
+}
+
+.checkout-submit-btn:hover {
+    background-color: var(--aseema-red-dark);
+}
+
+.error-message {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 1.5rem;
+}
+
+.success-message {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 1.5rem;
+}

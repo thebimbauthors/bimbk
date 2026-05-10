@@ -1,0 +1,140 @@
+.advanced-pdf-viewer-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #f5f5f5;
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+}
+
+.pdf-viewer-header {
+    height: 60px;
+    background-color: #333;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.header-info h2 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.header-info span {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-left: 1rem;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 0 1rem;
+}
+
+.close-btn:hover {
+    color: #ff6b6b;
+}
+
+.pdf-viewer-body-rpv {
+    flex: 1;
+    overflow: hidden;
+    height: 100%;
+    position: relative;
+}
+
+/* RPV Overrides if needed */
+.rpv-core__viewer {
+    height: 100%;
+}
+
+.sidebar {
+    width: 300px;
+    background: white;
+    border-right: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.sidebar h3 {
+    padding: 1rem;
+    margin: 0;
+    border-bottom: 1px solid #eee;
+    background: #fafafa;
+}
+
+.highlights-list {
+    padding: 1rem;
+}
+
+.no-highlights {
+    color: #999;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.sidebar-highlight {
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.sidebar-highlight:hover {
+    background: #f0f7ff;
+}
+
+.highlight-content blockquote {
+    margin: 0;
+    color: #333;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    border-left: 3px solid #ffd700;
+    padding-left: 0.5rem;
+}
+
+.highlight-location {
+    font-size: 0.8rem;
+    color: #999;
+    margin-top: 0.5rem;
+    text-align: right;
+}
+
+.main-pdf-area {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    background: #525659;
+    /* Adobe dark grey background */
+}
+
+.loading-spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    color: white;
+    font-size: 1.2rem;
+}
+
+/* React PDF Highlighter Overrides */
+.PdfHighlighter {
+    overflow-y: auto !important;
+    /* Enable vertical scrolling */
+    height: 100%;
+}
+
+.pdf-page {
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}

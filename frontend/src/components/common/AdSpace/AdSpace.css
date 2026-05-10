@@ -1,0 +1,59 @@
+.ad-space {
+    background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1.5rem 0;
+}
+
+.ad-placeholder {
+    text-align: center;
+    padding: 1rem;
+}
+
+.ad-label {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #999;
+    margin-bottom: 0.5rem;
+}
+
+.ad-size {
+    font-size: 0.85rem;
+    color: #666;
+    margin: 0;
+}
+
+/* Sidebar ads */
+.ad-sidebar {
+    position: sticky;
+    top: 20px;
+}
+
+/* Banner ads */
+.ad-banner {
+    margin: 2rem auto;
+}
+
+/* Inline ads between content */
+.ad-inline {
+    margin: 3rem 0;
+}
+
+@media (max-width: 768px) {
+    .ad-sidebar {
+        display: none;
+        /* Hide sidebar ads on mobile */
+    }
+
+    .ad-banner,
+    .ad-inline {
+        max-width: 100%;
+        height: auto;
+        min-height: 100px;
+    }
+}
